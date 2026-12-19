@@ -35,6 +35,7 @@ I build systems, not just interfaces — the interface people touch, the state b
 | **KelapaKu** | Single-page brand site explaining how coconuts become four product lines. Next.js 15 static export on a custom domain | [Live](https://www.kelapaku.my.id/) · [Source](https://github.com/forsha7class/kelapaku) |
 | **RIZZY** | Brand site and fully simulated Chicken Katsu + Es Kelapa ordering flow. React 19 + TypeScript, deterministic demo state machine, no backend | [Live](https://forsha7class.github.io/rizzy/) · [Source](https://github.com/forsha7class/rizzy) |
 | **Crystal Bar** | QR-based table ordering page for a bar in Bali: menu, cart, WhatsApp checkout and QRIS/USDT payment details. Plain HTML/CSS/JS | [Live](https://forsha7class.github.io/crystal-bar/) · [Source](https://github.com/forsha7class/crystal-bar) |
+| **Valen** | Single-page Valentine guest experience for Crystal Hotel: welcome, in-room TV guide and transportation requests. Self-contained HTML/CSS/JS | [Live](https://forsha7class.github.io/Valen/) · [Source](https://github.com/forsha7class/Valen) |
 | **FORSHA 7** | Class identity page for Bali Crystal College, driven by a single `PEOPLE` array in one static HTML file | [Live](https://forsha7class.github.io/FORSHA7/) · [Source](https://github.com/forsha7class/FORSHA7) |
 
 Every published build links to readable source. Case studies state what is implemented, what is deliberately missing, and how to check the claim yourself.
@@ -66,6 +67,7 @@ Every published build links to readable source. Case studies state what is imple
 | **KelapaKu** | Situs merek satu halaman yang menjelaskan bagaimana kelapa menjadi empat lini produk. Static export Next.js 15 di domain kustom | [Live](https://www.kelapaku.my.id/) · [Kode sumber](https://github.com/forsha7class/kelapaku) |
 | **RIZZY** | Situs merek dan alur pemesanan Chicken Katsu + Es Kelapa yang sepenuhnya disimulasikan. React 19 + TypeScript, state machine demo deterministik, tanpa backend | [Demo](https://forsha7class.github.io/rizzy/) · [Kode sumber](https://github.com/forsha7class/rizzy) |
 | **Crystal Bar** | Halaman pemesanan berbasis QR per meja untuk bar di Bali: menu, keranjang, checkout WhatsApp, dan detail pembayaran QRIS/USDT. HTML/CSS/JS murni | [Live](https://forsha7class.github.io/crystal-bar/) · [Kode sumber](https://github.com/forsha7class/crystal-bar) |
+| **Valen** | Halaman pengalaman tamu Valentine satu halaman untuk Crystal Hotel: sambutan, panduan TV kamar, dan permintaan transportasi. HTML/CSS/JS mandiri | [Live](https://forsha7class.github.io/Valen/) · [Kode sumber](https://github.com/forsha7class/Valen) |
 | **FORSHA 7** | Halaman identitas kelas Bali Crystal College, dirender dari satu array `PEOPLE` di satu berkas HTML statis | [Live](https://forsha7class.github.io/FORSHA7/) · [Kode sumber](https://github.com/forsha7class/FORSHA7) |
 
 Setiap karya yang terbit menautkan sumber yang bisa dibaca. Studi kasus menyebut apa yang sudah diimplementasikan, apa yang sengaja belum ada, dan cara memeriksa klaimnya sendiri.
